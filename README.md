@@ -16,6 +16,8 @@ ANTI::AUTHORITARIANISM | ANTI::ESTABLISHMENT | ANTI::CONSUMERISM;
 
 <img width="178" height="178" alt="anim" src="https://github.com/user-attachments/assets/178c7827-a135-450c-ad67-cf6fef96402c" />
 
+Hello, this is Rin, and this is my hobby programming profile. Most of my works here appear out of a desire to see how something works, me wanting to work on such machinery.
+
 Follow my last fm: [theflyoccultist](https://www.last.fm/user/theflyoccultist)
 
 ### Favorite Bands
