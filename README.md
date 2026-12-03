@@ -39,7 +39,7 @@ Follow my last fm: [theflyoccultist](https://www.last.fm/user/theflyoccultist)
 
 ### Favorite Things
 
-- Mathematics, C++, Common Lisp and Haskell
+- Mathematics, Audio Programming
 - Music Listening and Music Production
 - Makeup and Clothing
 - Bugs, Moths, Birds and Butterflies
